@@ -1,0 +1,4 @@
+{
+  "crons": [{ "path": "/api/snapshot", "schedule": "0 4 * * *" }],
+  "functions": { "api/snapshot.js": { "maxDuration": 60 } }
+}
